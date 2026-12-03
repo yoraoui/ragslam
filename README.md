@@ -300,8 +300,4 @@ IROS 2027.
 
 Apache-2.0 (see [`LICENSE`](LICENSE)).
 
-## Acknowledgements
 
-The project statement was prepared for the Fulbright Visiting Scholar Program (host:
-MIT CSAIL). RAGS-SLAM builds on ideas from ReMEmbR, LangGS-SLAM, SplaTAM, LERF, MaskCLIP and
-Depth Anything V2.
