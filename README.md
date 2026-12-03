@@ -26,7 +26,6 @@ consolidation: memory queried before map update.*
 | **Stefan Wermter** | Knowledge Technology, Dept. of Informatics, University of Hamburg, Germany |
 | **John J. Leonard** | CSAIL, Massachusetts Institute of Technology, USA |
 
-Work in progress toward an IROS 2027 submission. Results below are **preliminary**.
 
 ## How it works
 
