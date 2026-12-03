@@ -1,0 +1,56 @@
+{
+  "vo_noicp": {
+    "ate_cm_per_seed": [
+      8.34,
+      8.34,
+      8.34,
+      8.34,
+      8.34
+    ],
+    "ate_cm_mean": 8.34,
+    "ate_cm_std": 0.0,
+    "ate_cm_median": 8.34,
+    "psnr_db_mean": 13.68,
+    "fps_mean": 14.0,
+    "gaussians_mean": 40841
+  },
+  "vo_icp": {
+    "ate_cm_per_seed": [
+      7.15,
+      8.07,
+      8.14,
+      8.12,
+      7.03
+    ],
+    "ate_cm_mean": 7.7,
+    "ate_cm_std": 0.5,
+    "ate_cm_median": 8.07,
+    "psnr_db_mean": 13.79,
+    "fps_mean": 7.0,
+    "gaussians_mean": 27585
+  },
+  "cv_noicp": {
+    "ate_cm_single_run": 86.69,
+    "psnr_db": 9.59,
+    "fps": 44.76,
+    "gaussians": 16398
+  },
+  "cv_icp": {
+    "ate_cm_single_run": 84.99,
+    "psnr_db": 6.95,
+    "fps": 1.4,
+    "gaussians": 59324
+  },
+  "gt_poses": {
+    "ate_cm_single_run": 0.0,
+    "psnr_db": 14.45,
+    "fps": 18.99,
+    "gaussians": 40642
+  },
+  "vo_icp_unseeded_extra_runs_ate_cm": [
+    7.72,
+    7.26,
+    66.66
+  ],
+  "notes": "TUM fr1/desk, all 596 frames, RGB-D 640x480, no LLM. VO = ORB+PnP prior; G-ICP = frame-to-map refinement. cv = constant-velocity prior. ATE after Umeyama SE(3) alignment. RTX 5070 Laptop GPU, single-threaded numpy G-ICP."
+}

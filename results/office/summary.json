@@ -1,0 +1,28 @@
+{
+  "frames": 296,
+  "keyframes": 67,
+  "fps": 2.2,
+  "vo_success": 0.99,
+  "gicp_accepted": 0.128,
+  "gaussians": 107331,
+  "memory": {
+    "episodes": 21,
+    "active": 21,
+    "time_span": [
+      "2026-12-03 18:22:07",
+      "2026-12-03 18:22:26"
+    ]
+  },
+  "intrinsics": [
+    349.2,
+    349.2,
+    135.0,
+    240.0
+  ],
+  "episodes_in_gallery": 12,
+  "episodes_omitted_person": [
+    8,
+    9
+  ],
+  "qa_mean_seconds": 39.6
+}

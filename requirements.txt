@@ -1,0 +1,13 @@
+# installed into the 'ragslam' venv (see README); ROS 2 Humble packages come from /opt/ros
+--extra-index-url https://download.pytorch.org/whl/cu130
+torch
+torchvision
+numpy<2            # ROS Humble cv_bridge / tf_transformations are built against NumPy 1.x
+scipy<1.15
+transformers>=4.45,<5
+pillow
+opencv-python-headless<4.11
+ollama>=0.5
+pyyaml
+pytest<8           # ROS launch_testing plugin breaks with pytest 8
+setuptools==79.0.1 # colcon / ament_python need setuptools < 80

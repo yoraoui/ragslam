@@ -1,0 +1,38 @@
+# RAGS-SLAM on TurtleBot 4 (OAK-D Pro preview 250x250 + stereo depth, RPLIDAR, Create 3 odometry)
+# Every key is optional; defaults are in ragslam/pipeline.py (DEFAULTS).
+device: cuda
+features:
+  backend: clip                       # or a class path to an LSeg encoder (see README)
+  model: openai/clip-vit-base-patch32 # 512-d, same size as LSeg features
+  image_size: 448                     # dense grid = 14x14 patches
+depth:
+  source: topic                       # 'topic' (OAK-D stereo) | 'mono' (Depth Anything V2 + lidar scale)
+  min: 0.2
+  max: 4.0                            # OAK-D stereo gets noisy beyond ~4 m
+tracking:
+  mode: gicp                          # 'gicp' (odometry prior refined by G-ICP) | 'odom'
+  planar: true                        # ground robot: correct only x, y, yaw
+  min_fitness: 0.5
+  max_correction_m: 0.25
+  max_correction_deg: 8.0
+keyframe:
+  trans: 0.3
+  rot_deg: 20.0
+  max_dt: 5.0
+mapping:
+  voxel: 0.04
+  max_depth: 3.5
+  refine_iters: 10                    # differentiable-splatting refinement per keyframe (0 = off)
+memory:
+  place_radius: 1.0                   # m: episodes closer than this are "the same place"
+  place_yaw_deg: 50.0
+  tau_same: 0.88                      # CLIP image cosine for "familiar" (reinforce)
+  tau_change: 0.78                    # below this at the same place/heading -> "changed"
+  decay_days: 3.0                     # forgetting time-constant
+llm:
+  enabled: true
+  host: null                          # e.g. http://localhost:11434
+  vlm: qwen3.5:4b                     # captioning (vision)
+  agent: qwen3.5:4b                   # query agent (tool calling)
+  embedder: nomic-embed-text
+relocalize: true                      # memory-guided relocalisation when reloading a session

@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "RAGS-SLAM: Bio-Inspired Retrieval-Augmented Memory and Gaussian Splatting with Vision-Language Models for Lifelong Robot Navigation"
+type: software
+version: 0.1.0
+date-released: 2026-12-03
+license: Apache-2.0
+repository-code: "https://github.com/yoraoui/ragslam"
+authors:
+  - family-names: Raoui
+    given-names: Younes
+    affiliation: "Faculty of Sciences, Mohammed V University in Rabat, Morocco"
+  - family-names: Weber
+    given-names: Cornelius
+    affiliation: "Knowledge Technology, Department of Informatics, University of Hamburg, Germany"
+  - family-names: Wermter
+    given-names: Stefan
+    affiliation: "Knowledge Technology, Department of Informatics, University of Hamburg, Germany"
+  - family-names: Leonard
+    given-names: John J.
+    affiliation: "Computer Science and Artificial Intelligence Laboratory (CSAIL), MIT, USA"
+keywords:
+  - Gaussian Splatting SLAM
+  - Vision-Language Models
+  - Retrieval-Augmented Generation
+  - episodic memory
+  - lifelong navigation
+  - TurtleBot 4

@@ -1,0 +1,8 @@
+[
+ {"question": "Where is the orange traffic cone?", "expected": "seen in episodes 1, 4, 6 (near the white cabinet)"},
+ {"question": "Where did you see a yellow ball?", "expected": "yellow soccer ball under the black office chair (episodes 21-22)"},
+ {"question": "Where is the laundry basket?", "expected": "white laundry basket (episode 5)"},
+ {"question": "Where are the shoes?", "expected": "dark shoes against the wall (episodes 2, 13)"},
+ {"question": "Where did you see a sofa?", "expected": "dark sofa, low-angle view (episode 3)"},
+ {"question": "What was the first thing you saw?", "expected": "white cabinet / tiled room at the start (episode 0)"}
+]

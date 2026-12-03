@@ -1,0 +1,122 @@
+[
+  {
+    "question": "Where is the orange traffic cone?",
+    "expected": "seen in episodes 1, 4, 6 (near the white cabinet)",
+    "answer": "The orange traffic cone is at position [-2.32, 0.06] meters in the map frame according to the Gaussian map lookup (confidence: 56.5%). The most recent episode mentioning it places it near a white cabinet on a tiled floor with yellow tape around its middle and blue shoes nearby.",
+    "goal": [
+      -2.32,
+      0.06
+    ],
+    "evidence": [
+      6,
+      4,
+      1
+    ],
+    "tools": [
+      "locate_in_map",
+      "retrieve_from_text"
+    ],
+    "seconds": 42.2,
+    "judgement": "◐",
+    "note": "right episodes (6, 4, 1) retrieved; goal taken from the coarse map lookup (~0.7 m from episode 6), not verified"
+  },
+  {
+    "question": "Where did you see a yellow ball?",
+    "expected": "yellow soccer ball under the black office chair (episodes 21-22)",
+    "answer": "I saw a yellow ball in two places:\n\n- At position [-0.99, -3.13] meters (episode ID 21)\n- At position [-0.67, -2.63] meters (episode ID 22)",
+    "goal": null,
+    "evidence": [
+      21,
+      22,
+      6
+    ],
+    "tools": [
+      "retrieve_from_text"
+    ],
+    "seconds": 24.5,
+    "judgement": "✅",
+    "note": "episodes 21-22 (yellow soccer ball under the office chair)"
+  },
+  {
+    "question": "Where is the laundry basket?",
+    "expected": "white laundry basket (episode 5)",
+    "answer": "The laundry basket is at position [-1.68, -0.73] meters in the map frame. It was last seen on 2026-12-03 at 19:55:46 (about 22 minutes ago). The episode describes it as a white laundry basket positioned between a dark chair and a wooden cabinet, with tiled flooring visible.",
+    "goal": [
+      -1.68,
+      -0.73
+    ],
+    "evidence": [
+      5,
+      7,
+      23
+    ],
+    "tools": [
+      "locate_in_map",
+      "retrieve_from_text"
+    ],
+    "seconds": 43.1,
+    "judgement": "✅",
+    "note": "episode 5 (white laundry basket)"
+  },
+  {
+    "question": "Where are the shoes?",
+    "expected": "dark shoes against the wall (episodes 2, 13)",
+    "answer": "The shoes are at position [-0.55, -2.36] meters in the map frame. They were last seen on black tiles against a wall with circular patterns.",
+    "goal": [
+      -0.55,
+      -2.36
+    ],
+    "evidence": [
+      13,
+      2,
+      18
+    ],
+    "tools": [
+      "locate_in_map",
+      "retrieve_from_text"
+    ],
+    "seconds": 45.5,
+    "judgement": "✅",
+    "note": "episode 13 (shoes by the patterned wall); episode 2 also shows shoes"
+  },
+  {
+    "question": "Where did you see a sofa?",
+    "expected": "dark sofa, low-angle view (episode 3)",
+    "answer": "I saw a sofa at position [-1.47, -1.69] meters in the map frame. The episode was recorded on 2026-12-03 at 19:54:54 and describes a low-angle view from under a dark-colored sofa with light tiled flooring visible nearby.",
+    "goal": [
+      -1.47,
+      -1.69
+    ],
+    "evidence": [
+      3,
+      11,
+      19
+    ],
+    "tools": [
+      "retrieve_from_text"
+    ],
+    "seconds": 36.9,
+    "judgement": "✅",
+    "note": "episode 3 (under the dark sofa)"
+  },
+  {
+    "question": "What was the first thing you saw?",
+    "expected": "white cabinet / tiled room at the start (episode 0)",
+    "answer": "The first thing I saw was a bathroom with white tiled walls and floor, featuring a white cabinet on the left side with silver handles, a metallic cylindrical object below it, an electrical outlet connected to black cables. This was seen at position [-0.65, -0.5] meters in the map frame around 19:50-19:51 minutes ago (30.7 minutes before now).",
+    "goal": [
+      -0.65,
+      -0.5
+    ],
+    "evidence": [
+      0,
+      1,
+      2
+    ],
+    "tools": [
+      "retrieve_from_time"
+    ],
+    "seconds": 46.1,
+    "judgement": "✅",
+    "note": "episode 0 is the first episode"
+  }
+]

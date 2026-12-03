@@ -1,0 +1,148 @@
+[
+  {
+    "question": "Where is the orange traffic cone?",
+    "expected": "next to the white bookcase cabinet (video ~7-9 s)",
+    "answer": "The orange traffic cone is at position [0.64, -0.33] meters in the map frame. It was seen near a white cabinet and stacked chairs in a room corner.",
+    "goal": [
+      0.64,
+      -0.33
+    ],
+    "evidence": [
+      11,
+      6,
+      13
+    ],
+    "tools": [
+      "locate_in_map",
+      "retrieve_from_text"
+    ],
+    "seconds": 44.0,
+    "judgement": "✅",
+    "note": "episode 11 (cone next to white cabinet); goal at the episode"
+  },
+  {
+    "question": "Where did you see a robot on the floor?",
+    "expected": "the TurtleBot / robot vacuum near the white drawers (video ~18 s, end)",
+    "answer": "I saw a robot on the floor at position [0.24, -1.36] meters in map coordinates. The episode describes it as a black circular robot vacuum cleaner on a white tiled floor near a white cabinet with drawers and papers. This was seen 110.5 minutes ago (at approximately 18:22:26).",
+    "goal": null,
+    "evidence": [
+      20,
+      10,
+      16
+    ],
+    "tools": [
+      "retrieve_from_text"
+    ],
+    "seconds": 25.3,
+    "judgement": "✅",
+    "note": "episode 20, last frames of the video"
+  },
+  {
+    "question": "Is there a backpack somewhere? Where?",
+    "expected": "on the black chair in the corner with the posters (video ~10 s)",
+    "answer": "Yes, there is a backpack. It's blue and was seen on a black metal chair in an indoor scene at position [0.15, -0.3] meters. This episode has status 'active', meaning it describes the current state of that location.",
+    "goal": null,
+    "evidence": [
+      13,
+      12,
+      3
+    ],
+    "tools": [
+      "retrieve_from_text"
+    ],
+    "seconds": 25.3,
+    "judgement": "✅",
+    "note": "episode 13 (blue backpack on black chair)"
+  },
+  {
+    "question": "Where can I find a floor lamp?",
+    "expected": "black metal floor lamp beside the side table (video ~6-7 s)",
+    "answer": "You can find a floor lamp at position [3.57, -0.87] meters in the map frame according to the Gaussian map lookup. The most recent episode mentioning it (ID 10) places it near white tiles and a wooden side table at [0.7, -0.48], but this is from earlier today.",
+    "goal": null,
+    "evidence": [
+      10,
+      15,
+      7
+    ],
+    "tools": [
+      "locate_in_map",
+      "retrieve_from_text"
+    ],
+    "seconds": 39.3,
+    "judgement": "◐",
+    "note": "right episode (10) retrieved first, but the answer leads with a wrong map-lookup position (3.57, -0.87)"
+  },
+  {
+    "question": "Where is the printer?",
+    "expected": "black printer on the white drawer unit (video ~16-17 s)",
+    "answer": "The printer is at position [1.54, -1.22] meters in the map frame (episode ID 18). The locate_in_map tool also found it at approximately [1.68, -1.56], but the episode evidence supports this location more strongly as it describes a black printer on top of white drawers in an office setting.",
+    "goal": [
+      1.54,
+      -1.22
+    ],
+    "evidence": [
+      18,
+      19,
+      2
+    ],
+    "tools": [
+      "locate_in_map",
+      "retrieve_from_text"
+    ],
+    "seconds": 44.9,
+    "judgement": "✅",
+    "note": "episode 18 (printer on white drawers); goal at the episode"
+  },
+  {
+    "question": "Where are the coats hanging?",
+    "expected": "coat rack / hooks near the start (video ~1-2 s)",
+    "answer": "The coats are hanging at position [0.65, -0.97] meters in the map frame. This is based on an episode describing a cluttered indoor corner with dark blue and beige coats draped over hangers to the right of a white dresser. The location was observed 113.3 minutes ago (at approximately 20:48).",
+    "goal": null,
+    "evidence": [
+      3,
+      4,
+      5
+    ],
+    "tools": [
+      "locate_in_map",
+      "retrieve_from_text"
+    ],
+    "seconds": 44.3,
+    "judgement": "✅",
+    "note": "episode 3 (coats on hangers)"
+  },
+  {
+    "question": "What was the last thing you saw?",
+    "expected": "the robot on the floor by the white drawers (end of video)",
+    "answer": "The last thing I saw was a black circular robot vacuum cleaner on a white tiled floor in an office or home environment, near a white cabinet with drawers and some papers. This occurred at position [0.24, -1.36] meters around 18:22:26 on December 3rd, 2026.",
+    "goal": null,
+    "evidence": [
+      20,
+      19,
+      18
+    ],
+    "tools": [
+      "retrieve_from_time"
+    ],
+    "seconds": 44.4,
+    "judgement": "✅",
+    "note": "episode 20 is the last episode"
+  },
+  {
+    "question": "What did you see at the very beginning?",
+    "expected": "white drawer cabinet (video 0 s)",
+    "answer": "At the very beginning (earliest episode), I saw a bathroom interior featuring a patterned tiled wall on the left and a white sink counter on the right, located at position [1.0, -0.83] meters in map coordinates. This was recorded 114.5 minutes ago starting at 2026-12-03 18:22:11.",
+    "goal": null,
+    "evidence": [
+      7,
+      10,
+      11
+    ],
+    "tools": [
+      "retrieve_from_time"
+    ],
+    "seconds": 49.6,
+    "judgement": "❌",
+    "note": "returned episode 7 (18:22:11); the first is episode 0 (18:22:07)"
+  }
+]

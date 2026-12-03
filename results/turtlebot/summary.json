@@ -1,0 +1,19 @@
+{
+  "source": "live TurtleBot 4 (OAK-D Pro stereo depth over Wi-Fi + Create 3 odometry)",
+  "duration_s": 537,
+  "processed_frames": 174,
+  "path_length_m": 28.0,
+  "gaussians": 87773,
+  "episodes": 27,
+  "episodes_captioned": 25,
+  "reinforced_episodes(n_obs>1)": 17,
+  "max_n_obs": 8,
+  "episodes_in_gallery": 12,
+  "episodes_omitted_person": [
+    9,
+    14,
+    15,
+    18
+  ],
+  "qa_mean_seconds": 39.7
+}

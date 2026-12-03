@@ -1,0 +1,10 @@
+[
+ {"question": "Where is the orange traffic cone?", "expected": "next to the white bookcase cabinet (video ~7-9 s)"},
+ {"question": "Where did you see a robot on the floor?", "expected": "the TurtleBot / robot vacuum near the white drawers (video ~18 s, end)"},
+ {"question": "Is there a backpack somewhere? Where?", "expected": "on the black chair in the corner with the posters (video ~10 s)"},
+ {"question": "Where can I find a floor lamp?", "expected": "black metal floor lamp beside the side table (video ~6-7 s)"},
+ {"question": "Where is the printer?", "expected": "black printer on the white drawer unit (video ~16-17 s)"},
+ {"question": "Where are the coats hanging?", "expected": "coat rack / hooks near the start (video ~1-2 s)"},
+ {"question": "What was the last thing you saw?", "expected": "the robot on the floor by the white drawers (end of video)"},
+ {"question": "What did you see at the very beginning?", "expected": "white drawer cabinet (video 0 s)"}
+]

@@ -1,0 +1,8 @@
+| # | question | answer (shortened) | top evidence | judged | note | s |
+|---|---|---|---|---|---|---|
+| 1 | Where is the orange traffic cone? | The orange traffic cone is at position [-2.32, 0.06] meters in the map frame according to the Gaussian map lookup (confidence: 56.5%). The most recent episode m… | ep 6 | ◐ | right episodes (6, 4, 1) retrieved; goal taken from the coarse map lookup (~0.7 m from episode 6), not verified | 42.2 |
+| 2 | Where did you see a yellow ball? | I saw a yellow ball in two places:  - At position [-0.99, -3.13] meters (episode ID 21) - At position [-0.67, -2.63] meters (episode ID 22) | ep 21 | ✅ | episodes 21-22 (yellow soccer ball under the office chair) | 24.5 |
+| 3 | Where is the laundry basket? | The laundry basket is at position [-1.68, -0.73] meters in the map frame. It was last seen on 2026-12-03 at 19:55:46 (about 22 minutes ago). The episode describ… | ep 5 | ✅ | episode 5 (white laundry basket) | 43.1 |
+| 4 | Where are the shoes? | The shoes are at position [-0.55, -2.36] meters in the map frame. They were last seen on black tiles against a wall with circular patterns. | ep 13 | ✅ | episode 13 (shoes by the patterned wall); episode 2 also shows shoes | 45.5 |
+| 5 | Where did you see a sofa? | I saw a sofa at position [-1.47, -1.69] meters in the map frame. The episode was recorded on 2026-12-03 at 19:54:54 and describes a low-angle view from under a … | ep 3 | ✅ | episode 3 (under the dark sofa) | 36.9 |
+| 6 | What was the first thing you saw? | The first thing I saw was a bathroom with white tiled walls and floor, featuring a white cabinet on the left side with silver handles, a metallic cylindrical ob… | ep 0 | ✅ | episode 0 is the first episode | 46.1 |

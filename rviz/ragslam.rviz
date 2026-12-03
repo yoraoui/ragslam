@@ -1,0 +1,128 @@
+Panels:
+- Class: rviz_common/Displays
+  Name: Displays
+Visualization Manager:
+  Class: ''
+  Enabled: true
+  Name: root
+  Global Options:
+    Fixed Frame: ragslam_map
+    Background Color: 30; 30; 36
+    Frame Rate: 30
+  Displays:
+  - Class: rviz_default_plugins/Grid
+    Name: Grid
+    Enabled: true
+    Cell Size: 1
+    Plane Cell Count: 20
+  - Class: rviz_default_plugins/TF
+    Name: TF
+    Enabled: false
+  - Class: rviz_default_plugins/RobotModel
+    Name: RobotModel
+    Enabled: true
+    Description:
+      Source: Topic
+    Description Topic:
+      Value: /robot_description
+      Durability Policy: Transient Local
+  - Class: rviz_default_plugins/PointCloud2
+    Name: Gaussian map
+    Enabled: true
+    Topic:
+      Value: /ragslam/map_cloud
+      Depth: 5
+      History Policy: Keep Last
+      Reliability Policy: Reliable
+      Durability Policy: Volatile
+    Color Transformer: RGB8
+    Style: Points
+    Size (Pixels): 3
+    Decay Time: 0
+    Position Transformer: XYZ
+    Use Fixed Frame: true
+  - Class: rviz_default_plugins/PointCloud2
+    Name: Query relevancy
+    Enabled: false
+    Topic:
+      Value: /ragslam/query_cloud
+      Depth: 5
+      History Policy: Keep Last
+      Reliability Policy: Reliable
+      Durability Policy: Volatile
+    Color Transformer: RGB8
+    Style: Points
+    Size (Pixels): 4
+    Decay Time: 0
+    Position Transformer: XYZ
+    Use Fixed Frame: true
+  - Class: rviz_default_plugins/MarkerArray
+    Name: Episodic memory
+    Enabled: true
+    Topic:
+      Value: /ragslam/memory
+      Depth: 5
+      History Policy: Keep Last
+      Reliability Policy: Reliable
+      Durability Policy: Volatile
+    Namespaces: {}
+  - Class: rviz_default_plugins/Path
+    Name: Trajectory
+    Enabled: true
+    Topic:
+      Value: /ragslam/path
+      Depth: 5
+      History Policy: Keep Last
+      Reliability Policy: Reliable
+      Durability Policy: Volatile
+    Color: 255; 170; 0
+  - Class: rviz_default_plugins/Pose
+    Name: Goal
+    Enabled: true
+    Topic:
+      Value: /ragslam/goal
+      Depth: 5
+      History Policy: Keep Last
+      Reliability Policy: Reliable
+      Durability Policy: Volatile
+    Color: 0; 255; 0
+    Shape: Arrow
+  - Class: rviz_default_plugins/LaserScan
+    Name: Scan
+    Enabled: true
+    Topic:
+      Value: /scan
+      Depth: 5
+      History Policy: Keep Last
+      Reliability Policy: Best Effort
+      Durability Policy: Volatile
+    Size (m): 0.03
+  - Class: rviz_default_plugins/Image
+    Name: Camera
+    Enabled: true
+    Topic:
+      Value: /oakd/rgb/preview/image_raw
+      Depth: 5
+      History Policy: Keep Last
+      Reliability Policy: Best Effort
+      Durability Policy: Volatile
+  Views:
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Distance: 8
+      Pitch: 0.9
+      Yaw: 3.9
+      Focal Point:
+        X: 0
+        Y: 0
+        Z: 0
+      Target Frame: base_link
+  Tools:
+  - Class: rviz_default_plugins/Interact
+  - Class: rviz_default_plugins/MoveCamera
+  - Class: rviz_default_plugins/SetGoal
+    Topic:
+      Value: /goal_pose
+Window Geometry:
+  Width: 1500
+  Height: 900
