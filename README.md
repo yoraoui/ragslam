@@ -17,14 +17,6 @@ and drive to the answer. This repository is a ROS 2 Humble package that runs liv
 RAG-based ReMEmbR memory (bottom, the episodic memory); the dashed arrow is
 consolidation: memory queried before map update.*
 
-## Team
-
-| | Affiliation |
-|---|---|
-| **Younes Raoui** (lead) | Faculty of Sciences, Mohammed V University in Rabat, Morocco |
-| **Cornelius Weber** | Knowledge Technology, Dept. of Informatics, University of Hamburg, Germany |
-| **Stefan Wermter** | Knowledge Technology, Dept. of Informatics, University of Hamburg, Germany |
-| **John J. Leonard** | CSAIL, Massachusetts Institute of Technology, USA |
 
 
 ## How it works
